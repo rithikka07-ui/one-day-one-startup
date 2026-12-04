@@ -315,10 +315,19 @@ h1 { font-size: 1em; line-height: 1; margin-bottom: 22px; }
   display: inline-flex; align-items: center; gap: 12px; color: var(--mu); font-size: 0.95rem;
   opacity: 0; animation: revealFade 1.2s 1.2s var(--ease-out) forwards;
 }
-.lock span {
-  display: grid; place-items: center; min-width: 76px; height: 40px; padding: 0 18px;
-  border: 1.5px solid var(--ln); border-radius: var(--r-sm);
-  font-weight: 700; color: var(--tx); background: var(--surf);
+.lock img {
+  display: block;
+  object-fit: contain;
+  height: 55px;
+  width: auto;
+  max-width: 130px;
+}
+
+.lock {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
 }
 
 /* Hero illustration: bulb, microphone, strokes (static, no floating or spinning) */
