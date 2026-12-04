@@ -312,22 +312,23 @@ h1 { font-size: 1em; line-height: 1; margin-bottom: 22px; }
 }
 
 .lock {
-  display: inline-flex; align-items: center; gap: 12px; color: var(--mu); font-size: 0.95rem;
-  opacity: 0; animation: revealFade 1.2s 1.2s var(--ease-out) forwards;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  color: var(--mu);
+  font-size: 0.95rem;
+  opacity: 0;
+  animation: revealFade 1.2s 1.2s var(--ease-out) forwards;
 }
+
 .lock img {
   display: block;
   object-fit: contain;
   height: 55px;
   width: auto;
   max-width: 130px;
-}
-
-.lock {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  flex-wrap: wrap;
 }
 
 /* Hero illustration: bulb, microphone, strokes (static, no floating or spinning) */
