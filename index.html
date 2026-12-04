@@ -949,18 +949,12 @@ if (lowPower) document.documentElement.classList.add("low-power");
 
 /* 1. Register buttons */
 document.querySelectorAll("[data-cta]").forEach(function (btn) {
-  if (CONFIG.formUrl) {
-    btn.href = CONFIG.formUrl;
-    btn.target = "_blank";
-    btn.rel = "noopener noreferrer";
-    btn.removeAttribute("aria-disabled");
-    btn.classList.remove("is-disabled");
-  } else {
-    btn.setAttribute("aria-disabled", "true");
-    btn.classList.add("is-disabled");
-    btn.textContent = btn.hasAttribute("data-cta-short") ? "Opens soon" : "Registration opens soon";
-    btn.addEventListener("click", function (e) { e.preventDefault(); });
-  }
+  btn.href = CONFIG.formUrl;
+  btn.target = "_blank";
+  btn.rel = "noopener noreferrer";
+  btn.textContent = "Register now";
+  btn.removeAttribute("aria-disabled");
+  btn.classList.remove("is-disabled");
 });
 
 /* 2. Registration dates */
